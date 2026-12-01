@@ -1,3 +1,4 @@
+
 # Janpath — civic organization website template
 
 Janpath is a fictional Indian civic/political organization. This starter uses placeholder details and illustrative imagery. Replace the organization name, copy, contact details, leadership, photos, and links before publishing. It makes no claims about real organizations, people, endorsements, or achievements.
@@ -43,3 +44,5 @@ Admin: `/admin`. APIs are under `/api`; `/api/health` checks API/database availa
 ## Data and localization
 
 Public registration forms store submissions in PostgreSQL only after the user checks the consent box. The dashboard can review and update submission status. Site text/settings support English and Hindi columns. Replace all illustrative profiles and content in the admin dashboard before public use. Keep personal data access restricted and define a clear retention and deletion process for your deployment.
+
+Repository: poletry_form, a political organization website template.
